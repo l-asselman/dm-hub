@@ -1,2 +1,2 @@
 # dm-hub
-DM hub for dnd campaing
+DM management tool for dnd campaign
